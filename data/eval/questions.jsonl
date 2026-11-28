@@ -1,0 +1,41 @@
+{"id":"q01","q":"ArrayList 与 LinkedList 区别？","goldQuestion":"ArrayList 与 LinkedList 区别？","tags":["term"],"answerable":true}
+{"id":"q02","q":"什么是泛型擦除机制？为什么要擦除？","goldQuestion":"什么是泛型擦除机制？为什么要擦除？","tags":["term"],"answerable":true}
+{"id":"q03","q":"SSL 和 TLS 的区别？","goldQuestion":"SSL 和 TLS 的区别？","tags":["term"],"answerable":true}
+{"id":"q04","q":"什么是覆盖索引查询？","goldQuestion":"什么是覆盖索引查询？","tags":["term"],"answerable":true}
+{"id":"q05","q":"为什么要给锁设置一个过期时间？","goldQuestion":"为什么要给锁设置一个过期时间？","tags":["term"],"answerable":true}
+{"id":"q06","q":"AQS 资源获取源码分析（共享模式）","goldQuestion":"AQS 资源获取源码分析（共享模式）","tags":["term"],"answerable":true}
+{"id":"q07","q":"Comparable 和 Comparator 的区别","goldQuestion":"Comparable 和 Comparator 的区别","tags":["term"],"answerable":true}
+{"id":"q08","q":"MongoDB 适合什么应用场景？","goldQuestion":"MongoDB 适合什么应用场景？","tags":["term"],"answerable":true}
+{"id":"q09","q":"ArrayList 和 LinkedList 这俩集合到底啥区别啊，我该用哪个","goldQuestion":"ArrayList 与 LinkedList 区别？","tags":["oral"],"answerable":true}
+{"id":"q10","q":"泛型擦除是个啥，为啥非得擦","goldQuestion":"什么是泛型擦除机制？为什么要擦除？","tags":["oral"],"answerable":true}
+{"id":"q11","q":"https 的证书到底是怎么保证安全的","goldQuestion":"SSL/TLS 的工作原理","tags":["oral"],"answerable":true}
+{"id":"q12","q":"查数据的时候光看索引不查表，那叫啥","goldQuestions":["什么是覆盖索引查询？","什么是覆盖索引？"],"tags":["oral"],"answerable":true}
+{"id":"q13","q":"redis 加锁为啥还得设个过期时间啊","goldQuestion":"为什么要给锁设置一个过期时间？","tags":["oral"],"answerable":true}
+{"id":"q14","q":"mongodb 平时都拿来干嘛用","goldQuestion":"MongoDB 适合什么应用场景？","tags":["oral"],"answerable":true}
+{"id":"q15","q":"ArrayList 和 LinkedList 哪个插删更快","goldQuestion":"ArrayList 与 LinkedList 区别？","tags":["compare"],"answerable":true}
+{"id":"q16","q":"MyBatis 和 Hibernate 该怎么选","goldQuestion":"MyBatis 和 JPA/Hibernate 有什么区别？","tags":["compare"],"answerable":true}
+{"id":"q17","q":"SSL 和 TLS 到底差在哪，为啥现在都用 TLS","goldQuestion":"SSL 和 TLS 的区别？","tags":["compare"],"answerable":true}
+{"id":"q18","q":"我们公司年假多少天","goldQuestion":null,"tags":["unanswerable"],"answerable":false}
+{"id":"q19","q":"我的身份证什么时候过期","goldQuestion":null,"tags":["unanswerable"],"answerable":false}
+{"id":"q20","q":"2026 年双十一京东的销售额是多少","goldQuestion":null,"tags":["unanswerable"],"answerable":false}
+{"id":"q21","q":"java 编译出来的 class 文件，开头那几个字节是干嘛的","goldQuestion":"魔数（Magic Number）","tags":["desc"],"answerable":true}
+{"id":"q22","q":"class 文件里存字符串常量和方法名的那块区域叫什么","goldQuestion":"常量池（Constant Pool）","tags":["desc"],"answerable":true}
+{"id":"q23","q":"登录发的 token 快过期了，怎么让用户不用重新登录","goldQuestion":"JWT 的续签问题","tags":["desc"],"answerable":true}
+{"id":"q24","q":"用户点了退出登录，但手里的 token 其实还能用，这该咋办","goldQuestion":"注销登录等场景下 JWT 还有效","tags":["desc"],"answerable":true}
+{"id":"q25","q":"服务器的负载这个指标怎么看，跟 cpu 占用是一回事吗","goldQuestion":"load average 和 CPU 使用率","tags":["desc"],"answerable":true}
+{"id":"q26","q":"class 文件里标记这个类是 public 还是 final 的那部分叫啥","goldQuestion":"访问标志(Access Flags)","tags":["desc"],"answerable":true}
+{"id":"q27","q":"Class 文件的版本号是怎么规定的","goldQuestion":"Class 文件版本号（Minor&Major Version）","tags":["longtail"],"answerable":true}
+{"id":"q28","q":"JDK12 里那个低延迟的垃圾回收器叫什么","goldQuestion":"JEP 189: Shenandoah（低延迟垃圾收集器，实验性）","tags":["longtail"],"answerable":true}
+{"id":"q29","q":"Dubbo 架构里有哪些核心角色","goldQuestion":"Dubbo 架构中的核心角色有哪些？","tags":["longtail"],"answerable":true}
+{"id":"q30","q":"token 体积太大有什么坏处","goldQuestion":"JWT 体积太大","tags":["longtail"],"answerable":true}
+{"id":"q31","q":"MongoDB 底层是怎么存的","goldQuestion":"MongoDB 的存储结构是什么？","tags":["longtail"],"answerable":true}
+{"id":"q32","q":"为什么要做分布式部署","goldQuestion":"为什么要分布式?","tags":["longtail"],"answerable":true}
+{"id":"q33","q":"为什么要用 Dubbo 这个框架","goldQuestion":"为什么要用 Dubbo?","tags":["confuse"],"answerable":true}
+{"id":"q34","q":"Java 里方法名和变量名一般怎么写","goldQuestion":"Java 语言基本命名规范","tags":["confuse"],"answerable":true}
+{"id":"q35","q":"读文本文件应该用字节流还是字符流","goldQuestion":"Reader（字符输入流）","tags":["confuse"],"answerable":true}
+{"id":"q36","q":"MongoDB 有什么特点","goldQuestion":"MongoDB 有什么特点？","tags":["confuse"],"answerable":true}
+{"id":"q37","q":"配置文件里的字段名用下划线还是驼峰","goldQuestion":"蛇形命名法（snake_case）","tags":["confuse"],"answerable":true}
+{"id":"q38","q":"MongoDB 到底是个什么东西","goldQuestion":"MongoDB 是什么？","tags":["confuse"],"answerable":true}
+{"id":"q39","q":"HashMap 的扩容机制是什么","goldQuestion":"resize 方法","tags":["desc"],"answerable":true}
+{"id":"q40","q":"HashMap 扩容后元素怎么重新分布","goldQuestion":"4. 扩容 rehash","tags":["desc"],"answerable":true}
+{"id":"q41","q":"ThreadLocalMap 满了会怎样","goldQuestion":"ThreadLocalMap 扩容机制","tags":["desc"],"answerable":true}

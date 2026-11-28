@@ -1,0 +1,21 @@
+# 构建产物
+target/
+logs/
+*.class
+
+# 语料（自行 clone，见 README「准备语料」）
+data/docs/
+data/corpus/
+
+# 向量缓存（体积大、可重建）
+data/cache/
+
+# 本地配置与密钥
+.env
+config.local.properties
+*.local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
